@@ -254,13 +254,13 @@ CSUN  CALL EXIT (0)
       CALL MESAGE (-37,0,NAME)
 C
 C     DETERMINE LINK NUMBER FOR 6600
-C
+C     (Obsolete CDC 6600 code - LINK call disabled for gfortran)
    67 I = ANDF(4095,RSHIFT(JOBSEG,36))
       I1 = I/64
       I2 = I - I1*64
       I  = 10*I1 + I2 - 297
       I76= 76
-      CALL LINK (I,ITAB10(I76),0)
+C     CALL LINK (I,ITAB10(I76),0)  ! Obsolete CDC 6600 intrinsic
       GO TO 350
 C
 C

@@ -2,11 +2,13 @@
 C********************************************************************           
 C     DBMDIA - DUMPS THE IN MEMORY DATA BASE DIRECTORY                          
 C********************************************************************           
-      INCLUDE  'DSIOF.COM'                                                      
+      INCLUDE  'DSIOF.COM'
       INCLUDE  'ZZZZZZ.COM'
-      COMMON / SYSTEM / ISYSBF, IWR                                             
-      INTEGER           SCRATCH(2)                                              
-      DATA              SCRATCH / 'SCRA','TCHX' /                               
+      COMMON / SYSTEM / ISYSBF, IWR
+      INTEGER           SCRATCH(2)
+      CHARACTER*4       SCRATC(2)
+      EQUIVALENCE       (SCRATCH(1), SCRATC(1))
+      DATA              SCRATC / 'SCRA','TCHX' /                               
       IBLKSZ = ISYSBF - 4                                                       
       ITOTI  = 0                                                                
       ITOTX  = 0                                                                
