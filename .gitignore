@@ -1,0 +1,46 @@
+# Compiled object files
+*.o
+
+# Static libraries
+*.a
+
+# Executables
+bin/nastrn
+nastrn
+
+# Build directories
+build/
+build_final/
+
+# Build logs
+build.log
+build_final.log
+*.log
+
+# Fortran module files
+*.mod
+
+# Test outputs
+test_results/
+test_run/
+
+# NASTRAN runtime files
+fort.*
+none
+*.dic
+*.nptp
+*.optp
+
+# Scratch files
+scr*/
+
+# Editor/IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
